@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3ei043/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 跋婦科仙方一編流傳已久夙耳其名未驗其妙不免以尋常方書置之客歲室人抱疴更數醫迄無少效不得已乃檢是編據其論與症合者試之一劑而安歷試皆然且聞二三知已遵而用者金云奇驗益信是編之善誠非尋常方書所可比擬因坊板刷印既久漫漶孔多爰澤校付梓以公同好查原本凡例云各方所載人參即系黨參竊思二者力相懸殊萬難通用即遵改為黨參應用人參者以遼參別之諸如此類細加剔釐原期正其歧疑非敢有所僭妄惟祈閱者臨時審慎切莫輕為加減致乖妙用第恐仍有疏忽不免紕繆如蒙高明賜之指正尤鄙人之厚幸也夫光緒歲在丁酉百花生日燕山張廷佐敏臣氏謹跋
+  hash: sha256:143122f2fbd351b218fab0e722a979c234b1d7787b6360d4cddadaea8e49aea1
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ei043_jc_000-d11.h1s1}
+metadata:
+  title: 女科仙方
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei043.xml
+hash: sha256:4d1e734f31406a5dee7aa34b50c01cbc5b5b8c5df64dd95aa9faa901f6a4866d
